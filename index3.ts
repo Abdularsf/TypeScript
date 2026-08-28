@@ -44,3 +44,21 @@ let user2 : User= {
     lastname : "arsf",
     age : 22
 }
+
+type KeyInput = "up" | "down" | "left" | "right" ;
+
+enum Direction {
+    Up,
+    Down,
+    Left,
+    Right
+}
+
+function doSomething(keyPressed : Direction){
+    if(keyPressed == Direction.Up){
+
+    }
+}
+
+doSomething(Direction.Up);
+console.log(Direction.Down);
